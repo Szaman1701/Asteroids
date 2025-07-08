@@ -1,4 +1,5 @@
 import pygame
+import sys
 from constants import *
 from player import *
 from asteroidfield import AsteroidField
@@ -45,6 +46,12 @@ def main():
             if event.type == pygame.QUIT:
                  return
         dt = clock.tick(60) / 1000
+
+        for i in asteroids:
+            if i.collisions(player):
+                print("GAME OVER")
+                sys.exit()
+            
 
 
 if __name__ == "__main__":
