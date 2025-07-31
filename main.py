@@ -56,7 +56,14 @@ def main():
                 print("GAME OVER")
                 sys.exit()
             
-        
+        for i in asteroids:
+            for s in shots:
+                if i.collisions(s):
+                    i.kill()
+                    s.kill()
+
+                
+
         
 
 if __name__ == "__main__":
