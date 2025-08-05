@@ -59,7 +59,7 @@ def main():
         for i in asteroids:
             for s in shots:
                 if i.collisions(s):
-                    i.kill()
+                    i.split()
                     s.kill()
 
                 
